@@ -1,4 +1,3 @@
-Welcome to the math_capstone_wiki wiki!
 
 
 $$
@@ -6,3 +5,11 @@ $$
 $$
 
 we were looking at [[mixture models]]
+
+edit live
+
+## headings
+
+foo 
+
+[[camelCase]]
